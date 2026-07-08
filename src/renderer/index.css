@@ -1,0 +1,17 @@
+@import url('https://googleapis.com');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Force clear the invisible browser container spacing */
+html, body, #root {
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box;
+  height: 100%;
+}
+
+@theme {
+  --font-sans: 'Poppins', sans-serif;
+}
